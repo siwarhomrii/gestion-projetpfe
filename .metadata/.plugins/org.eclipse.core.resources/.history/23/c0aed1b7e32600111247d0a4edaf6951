@@ -1,0 +1,5 @@
+package tn.uib.bnpl.gestion_demande.config;
+
+public class CorsConfig {
+
+}
